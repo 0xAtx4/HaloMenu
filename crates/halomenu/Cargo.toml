@@ -1,0 +1,22 @@
+[package]
+name = "halomenu"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "HaloMenu CLI and daemon binary"
+
+[[bin]]
+name = "hm"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+halomenu-core = { path = "../halomenu-core" }
+halomenu-editor = { path = "../halomenu-editor" }
+halomenu-platform = { path = "../halomenu-platform" }
+halomenu-render = { path = "../halomenu-render" }
+image.workspace = true
+tiny-skia.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true

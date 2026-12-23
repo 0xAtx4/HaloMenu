@@ -1,0 +1,14 @@
+[package]
+name = "halomenu-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Pure cross-platform core for HaloMenu: data model, themes, geometry, interaction state machine, actions, dynamic menus, IPC"
+
+[dependencies]
+directories.workspace = true
+notify-rust.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true

@@ -1,0 +1,15 @@
+[package]
+name = "halomenu-editor"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Visual menu and theme editor for HaloMenu built with eframe/egui"
+
+[dependencies]
+eframe.workspace = true
+egui.workspace = true
+halomenu-core = { path = "../halomenu-core" }
+halomenu-platform = { path = "../halomenu-platform" }
+halomenu-render = { path = "../halomenu-render" }
+tiny-skia.workspace = true
+tracing.workspace = true

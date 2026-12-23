@@ -1,0 +1,16 @@
+[package]
+name = "halomenu-render"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Pure-Rust 2D software renderer for HaloMenu using tiny-skia, resvg, and cosmic-text"
+
+[dependencies]
+base64.workspace = true
+cosmic-text.workspace = true
+fontdb.workspace = true
+halomenu-core = { path = "../halomenu-core" }
+image.workspace = true
+resvg.workspace = true
+tiny-skia.workspace = true
+tracing.workspace = true

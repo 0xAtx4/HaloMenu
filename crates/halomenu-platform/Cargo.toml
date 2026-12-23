@@ -1,0 +1,23 @@
+[package]
+name = "halomenu-platform"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Display backends and platform integration for HaloMenu (Wayland wlr-layer-shell + cross-platform winit/softbuffer fallback)"
+
+[dependencies]
+halomenu-core = { path = "../halomenu-core" }
+halomenu-render = { path = "../halomenu-render" }
+softbuffer.workspace = true
+thiserror.workspace = true
+tiny-skia.workspace = true
+tracing.workspace = true
+winit.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+calloop.workspace = true
+calloop-wayland-source.workspace = true
+smithay-client-toolkit.workspace = true
+wayland-client.workspace = true
+wayland-protocols.workspace = true
+wayland-protocols-wlr.workspace = true
